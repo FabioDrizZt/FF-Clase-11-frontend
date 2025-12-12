@@ -1,0 +1,102 @@
+table {
+  border-collapse: collapse; /* Eliminar especio entre bordes */
+  width: 100%; /* Ajustar ancho a 100% */
+  font-size: 0.9em; /* Tamaño de fuente más pequeño */
+  font-family: Arial, sans-serif; /* Fuente legible */
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15); /* Sombra */
+  text-align: left;
+  border: 1px solid black;
+}
+
+thead tr {
+  background-color: #009879;
+  color: #fff;
+  border-bottom: 2px solid black;
+}
+
+tbody tr:nth-child(even) {
+  background-color: grey;
+  color: #f2f2f2;
+}
+
+tr {
+  padding: 12px 15px;
+}
+
+tr:hover {
+  text-decoration: underline;
+  background-color: indigo !important;
+  cursor: pointer;
+}
+
+button {
+  border-radius: 10%;
+  padding: 10px 20px;
+  font-size: 32px;
+  /* transition-property: background-color, color;
+  transition-duration: 5s; */
+  /* transition: 
+    background-color 0.5s,
+    color 0.2s; */
+  transition: all 0.5s linear;
+  &:hover {
+    cursor: pointer;
+    background-color: #1a73e8;
+    color: #fff;
+  }
+}
+
+.mi-elemento2 {
+  width: 100px;
+  height: 100px;
+  outline: 1px dashed black;
+  transform: translateY(100%);
+  position: relative;
+  z-index: -10;
+}
+
+.mi-elemento {
+  width: 100px;
+  height: 100px;
+  background-color: salmon;
+  transition: all 0.5s linear;
+
+  &:hover {
+    /* transform: translate(50%, -50%); */
+    /* transform: scale(80%, 50%); */
+    /* transform: rotate(1turn); */
+    /* transform: skew(15deg,-30deg); */
+    transform: rotate(45deg) translate(50%, -50%) skew(15deg, -30deg)
+      scale(80%, 50%);
+  }
+}
+
+.animacion {
+  font-size: 100px;
+  /* animation-name: fantasma;
+  animation-duration: 4s;
+  animation-iteration-count: infinite; */
+  animation: fantasma 1s infinite linear;
+}
+
+@keyframes fantasma {
+  0% {
+    opacity: 0%;
+  }
+  50% {
+    transform: translateY(-120px);
+    opacity: 50%;
+  }
+  100% {
+    opacity: 0%;
+  }
+}
+
+@keyframes girar {
+  0% {
+    transform: rotate(0turn);
+  }
+  100% {
+    transform: rotate(1turn);
+  }
+}
